@@ -1,0 +1,10 @@
+{
+  "en": {
+    "welcome": "Welcome to My Creative Space!",
+    "nav": ["Index", "Home", "Projects", "Cozy Corner", "Dev Logs", "About", "Contact"]
+  },
+  "pt": {
+    "welcome": "Bem-vindo ao Meu Espaço Criativo!",
+    "nav": ["Início", "Página Inicial", "Projetos", "Cantinho Aconchegante", "Logs de Dev", "Sobre", "Contato"]
+  }
+}

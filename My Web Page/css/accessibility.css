@@ -1,0 +1,29 @@
+/* High Contrast Mode */
+body.high-contrast {
+  background-color: #000;
+  color: #fff;
+}
+
+body.high-contrast a {
+  color: #0ff;
+}
+
+body.high-contrast button {
+  background: #fff;
+  color: #000;
+}
+
+/* Font Size Toggle */
+body.font-large {
+  font-size: 18px;
+}
+
+body.font-xlarge {
+  font-size: 20px;
+}
+
+/* Focus styles for keyboard navigation */
+:focus {
+  outline: 3px solid var(--secondary-color);
+  outline-offset: 2px;
+}

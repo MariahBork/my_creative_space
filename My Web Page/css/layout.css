@@ -1,0 +1,34 @@
+/* Header */
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+/* Navigation */
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 1rem;
+  background: var(--bg-dark);
+}
+
+nav a {
+  font-weight: bold;
+}
+
+/* Main content */
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: var(--bg-dark);
+  color: var(--text-light);
+}

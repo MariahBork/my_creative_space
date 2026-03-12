@@ -1,0 +1,111 @@
+/* Smooth transitions */
+* {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Button hover */
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Project card hover */
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Fade-in effect for sections */
+section {
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Cozy Corner glowing effect */
+#cozy-visual img {
+  animation: cozyGlow 3s infinite alternate;
+}
+
+@keyframes cozyGlow {
+  from {
+    filter: brightness(0.9);
+  }
+  to {
+    filter: brightness(1.2);
+  }
+}
+
+/* Loader styles */
+#page-loader {
+  position: fixed;
+  inset: 0;
+  background: var(--bg-dark);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#page-loader .spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #ccc;
+  border-top-color: var(--primary-color);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+#page-loader.fade-out {
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+#page-loader .spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px dashed var(--accent-color);
+  border-radius: 50%;
+  animation: spin 1s steps(8) infinite;
+}
+
+/* Nav links retro hover */
+nav a {
+  font-family: 'Press Start 2P', cursive;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: var(--accent-color);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+nav a:hover::after {
+  transform: scaleX(1);
+}
+
+/* Cozy Corner glowing lamp effect */
+#cozy-visual img {
+  filter: drop-shadow(0 0 10px var(--secondary-color));
+  animation: cozyLamp 4s infinite alternate;
+}
+
+@keyframes cozyLamp {
+  from { filter: drop-shadow(0 0 8px var(--secondary-color)); }
+  to { filter: drop-shadow(0 0 16px var(--secondary-color)); }
+}

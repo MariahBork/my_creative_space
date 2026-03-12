@@ -1,0 +1,55 @@
+/* Night Theme */
+body.theme-night {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+}
+
+body.theme-night header,
+body.theme-night footer {
+  background-color: #1a1a1a;
+}
+
+body.theme-night nav {
+  background-color: #222;
+}
+
+body.theme-night .project-card {
+  background-color: #1e1e1e;
+}
+
+/* Day Theme */
+body.theme-day {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+
+body.theme-day header,
+body.theme-day footer {
+  background-color: #f0f0f0;
+}
+
+body.theme-day nav {
+  background-color: #ddd;
+}
+
+body.theme-day .project-card {
+  background-color: #fff;
+  border: 1px solid #ccc;
+}
+
+/* Day theme paper texture */
+body.theme-day {
+  background: var(--bg-light) url("../assets/images/textures/paper.png");
+  background-size: cover;
+}
+
+/* Night theme starry sky */
+body.theme-night {
+  background: var(--bg-dark) url("../assets/images/textures/stars.png");
+  background-size: cover;
+}
+
+/* Retro font shadows */
+h1, h2, h3 {
+  text-shadow: 2px 2px var(--accent-color);
+}

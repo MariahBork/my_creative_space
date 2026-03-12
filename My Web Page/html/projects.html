@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Mariah's Creative Space</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/themes.css">
+    <link rel="stylesheet" href="../css/accessibility.css">
+</head>
+
+<body class="theme-night" data-lang="en">
+
+    <!-- Global controls -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌗</button>
+    <button id="lang-switch" class="language-switch" aria-label="Switch language">🌍</button>
+    <div class="volume-control">
+        <label for="volume">Volume</label>
+        <input id="volume" type="range" min="0" max="1" step="0.1" value="0.5">
+    </div>
+
+    <!-- Header -->
+    <header>
+        <h1>Projects</h1>
+        <p>Here you can explore my creative and technical projects.</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Index</a></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="cozy.html">Cozy Corner</a></li>
+            <li><a href="blog.html">Dev Logs</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main content -->
+    <main>
+        <section id="projects-grid">
+            <h2>My Projects</h2>
+            <div class="project-cards">
+
+                <!-- Project Card 1 -->
+                <article class="project-card">
+                    <img src="../assets/images/project-cards/sample1.png" alt="Preview of Project One">
+                    <h3>Project One</h3>
+                    <p>A short description of the first project. This could be a game, app, or artwork.</p>
+                    <a href="#">View details</a>
+                </article>
+
+                <!-- Project Card 2 -->
+                <article class="project-card">
+                    <img src="../assets/images/project-cards/sample2.png" alt="Preview of Project Two">
+                    <h3>Project Two</h3>
+                    <p>A short description of the second project. Highlight what makes it special.</p>
+                    <a href="#">View details</a>
+                </article>
+
+                <!-- Project Card 3 -->
+                <article class="project-card">
+                    <img src="../assets/images/project-cards/sample3.png" alt="Preview of Project Three">
+                    <h3>Project Three</h3>
+                    <p>A short description of the third project. Mention tools or inspiration.</p>
+                    <a href="#">View details</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Project Detail Modal -->
+        <div id="project-modal" class="modal">
+            <div class="modal-content">
+                <span id="modal-close" class="close">&times;</span>
+                <img id="modal-image" src="" alt="Project preview">
+                <h3 id="modal-title"></h3>
+                <p id="modal-description"></p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Mariah Bork — All rights reserved.</p>
+    </footer>
+
+    <!-- JS scripts -->
+    <script src="../js/interactions.js"></script>
+    <script src="../js/animations.js"></script>
+    <script src="../js/loader.js"></script>
+    <script src="../js/devlogs.js"></script>
+    <script src="../js/contact.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/language.js"></script>
+    <script src="../js/audio.js"></script>
+    <script src="../js/accessibility.js"></script>
+</body>
+
+</html>

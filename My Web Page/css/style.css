@@ -1,0 +1,123 @@
+/* Buttons (theme, language, etc.) */
+button {
+  background: var(--primary-color);
+  border: none;
+  padding: 0.5rem 1rem;
+  margin: 0.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+}
+
+button:hover {
+  background: var(--secondary-color);
+}
+
+/* Volume control */
+.volume-control {
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.volume-control input[type="range"] {
+  width: 200px;
+}
+
+/* Sections */
+section {
+  margin-bottom: 2rem;
+}
+
+section h2 {
+  margin-bottom: 1rem;
+  color: var(--secondary-color);
+}
+
+/* Project cards */
+.project-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  background: #1e1e1e;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.project-card img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+
+.project-card h3 {
+  margin: 0.5rem 0;
+}
+
+/* Cozy gradient background */
+body.theme-night {
+  background: linear-gradient(180deg, #1a1a1a, #2a2a2a);
+}
+
+body.theme-day {
+  background: linear-gradient(180deg, #faf3e0, #fff);
+}
+
+/* Retro pixel borders */
+.project-card {
+  border: 3px solid var(--accent-color);
+  box-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
+}
+
+/* Cozy glow for buttons */
+button {
+  background: var(--primary-color);
+  color: #000;
+  box-shadow: 0 0 8px rgba(255, 179, 71, 0.7);
+}
+
+button:hover {
+  background: var(--secondary-color);
+  box-shadow: 0 0 12px rgba(135, 206, 235, 0.8);
+}
+
+/* Modal base */
+.modal {
+  display: none; /* hidden by default */
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal content */
+.modal-content {
+  background: var(--bg-light);
+  color: var(--text-dark);
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* Close button */
+.close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 2rem;
+  cursor: pointer;
+  color: var(--accent-color);
+}
+
+.modal img {
+  max-width: 100%;
+  margin-bottom: 1rem;
+}
+
