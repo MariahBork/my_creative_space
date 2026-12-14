@@ -71,10 +71,11 @@ My Web Page/
 
 ## Sobre as imagens
 
-Algumas páginas referenciam imagens de prévia de projeto
-(`assets/images/project-cards/sample1.png`, `sample2.png`, `sample3.png`) e a ilustração
-da vila (`assets/images/cozy-village.png`). Esses arquivos ainda **não estão no
-repositório**, então esses espaços aparecem vazios na página. É o próximo item da lista.
+As imagens de prévia dos projetos e a ilustração da vila ainda são **placeholders** em
+SVG (`assets/images/placeholder.svg` e as cópias em `project-cards/`). Eles existem para
+que a página não mostre ícone quebrado, mas precisam ser trocados pelas artes de verdade.
+Basta substituir os arquivos mantendo o nome, ou apontar o `src` do HTML para o arquivo
+novo.
 
 ## Acessibilidade
 
@@ -85,7 +86,7 @@ repositório**, então esses espaços aparecem vazios na página. É o próximo 
 
 ## Próximos passos
 
-- Adicionar as imagens de prévia dos projetos
+- Trocar os placeholders SVG pelas artes de verdade
 - Publicar no GitHub Pages para o site ficar no ar
 - Separar os textos fixos das páginas para dentro do `lang.json`
 - Testar a navegação por leitor de tela
