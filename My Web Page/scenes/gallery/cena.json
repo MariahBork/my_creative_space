@@ -1,0 +1,15 @@
+{
+  "id": "gallery",
+  "titulo": "Gallery",
+  "tamanho": [320, 180],
+  "nota": "Parede com tres quadros iluminados, banco de madeira e vaso.",
+  "camadas": [
+    { "arquivo": "fundo.png", "alt": "parede, quadros e banco" },
+    { "arquivo": "luzes.png", "anim": "pulsar", "alt": "luzes sobre os quadros" },
+    { "arquivo": "pato.png", "anim": "idle", "alt": "patinho de borracha no banco" }
+  ],
+  "cliques": [
+    { "id": "luz", "acao": "alternar-luz", "rotulo": "acender ou apagar as luzes dos quadros", "area": null },
+    { "id": "pato", "acao": "pato", "rotulo": "apertar o patinho", "area": null }
+  ]
+}

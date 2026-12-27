@@ -1,0 +1,17 @@
+{
+  "id": "pub",
+  "titulo": "Pub",
+  "tamanho": [320, 180],
+  "nota": "Balcao de bar com torneira de chope, bandeirinhas e copo com espuma.",
+  "camadas": [
+    { "arquivo": "fundo.png", "alt": "balcao, prateleiras e garrafas" },
+    { "arquivo": "luz.png", "luz": true, "anim": "tremular", "alt": "halo da luminaria pendente" },
+    { "arquivo": "bandeirinhas.png", "anim": "balancar", "alt": "bandeirinhas penduradas" },
+    { "arquivo": "pato.png", "anim": "idle", "alt": "patinho de borracha" }
+  ],
+  "cliques": [
+    { "id": "luz", "acao": "alternar-luz", "rotulo": "acender ou apagar a luz", "area": null },
+    { "id": "pato", "acao": "pato", "rotulo": "apertar o patinho", "area": null },
+    { "id": "torneira", "acao": "servir", "rotulo": "puxar o chope", "area": null }
+  ]
+}

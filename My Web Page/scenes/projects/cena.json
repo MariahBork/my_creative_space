@@ -1,0 +1,17 @@
+{
+  "id": "projects",
+  "titulo": "Projects",
+  "tamanho": [320, 180],
+  "nota": "Mesa de trabalho com mesa digitalizadora, pegboard, janela e prateleira de tintas.",
+  "camadas": [
+    { "arquivo": "fundo.png", "alt": "mesa, pegboard e janela" },
+    { "arquivo": "luz.png", "luz": true, "anim": "tremular", "alt": "halo da luminaria" },
+    { "arquivo": "planta.png", "anim": "balancar", "alt": "planta da janela" },
+    { "arquivo": "pato.png", "anim": "idle", "alt": "patinho de borracha" }
+  ],
+  "cliques": [
+    { "id": "luz", "acao": "alternar-luz", "rotulo": "acender ou apagar a luz", "area": null },
+    { "id": "pato", "acao": "pato", "rotulo": "apertar o patinho", "area": null },
+    { "id": "planta", "acao": "planta", "rotulo": "mexer na planta", "area": null }
+  ]
+}

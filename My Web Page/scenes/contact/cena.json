@@ -1,0 +1,20 @@
+{
+  "id": "contact",
+  "titulo": "Contact",
+  "tamanho": [320, 180],
+  "nota": "Panda-vermelho na janela olhando o por do sol com o moinho. O sol descendo enquanto a pessoa escreve fica no codigo da pagina. O pato e o escondido mais dificil: dois pixels la no campo.",
+  "camadas": [
+    { "arquivo": "fundo.png", "alt": "quarto, janela, mesa, almofada e paisagem" },
+    { "arquivo": "moinho.png", "anim": "girar", "origem": null, "alt": "pas do moinho" },
+    { "arquivo": "disco.png", "anim": "girar", "alt": "disco do toca-discos" },
+    { "arquivo": "luz.png", "luz": true, "anim": "tremular", "alt": "halo da luminaria" },
+    { "arquivo": "panda.png", "anim": "idle", "alt": "panda-vermelho no parapeito" },
+    { "arquivo": "pato.png", "anim": "idle", "alt": "patinho escondido no horizonte" }
+  ],
+  "cliques": [
+    { "id": "luz", "acao": "alternar-luz", "rotulo": "acender ou apagar a luz", "area": null },
+    { "id": "pato", "acao": "pato", "rotulo": "apertar o patinho", "area": null },
+    { "id": "tigela", "acao": "tigela", "rotulo": "sacudir a tigela de bolinhas", "area": null },
+    { "id": "disco", "acao": "tocar", "rotulo": "tocar o disco", "area": null }
+  ]
+}

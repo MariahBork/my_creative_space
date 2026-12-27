@@ -1,0 +1,15 @@
+{
+  "id": "home",
+  "titulo": "Home",
+  "tamanho": [320, 180],
+  "nota": "Arte nova: voce no quarto, na mesa. Unica cena ainda sem arte de referencia.",
+  "camadas": [
+    { "arquivo": "fundo.png", "alt": "quarto, mesa e painel" },
+    { "arquivo": "luz.png", "luz": true, "anim": "tremular", "alt": "halo da luminaria" },
+    { "arquivo": "pato.png", "anim": "idle", "alt": "patinho de borracha" }
+  ],
+  "cliques": [
+    { "id": "luz", "acao": "alternar-luz", "rotulo": "acender ou apagar a luz", "area": null },
+    { "id": "pato", "acao": "pato", "rotulo": "apertar o patinho", "area": null }
+  ]
+}

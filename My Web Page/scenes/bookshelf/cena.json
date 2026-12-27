@@ -1,0 +1,18 @@
+{
+  "id": "bookshelf",
+  "titulo": "Bookshelf",
+  "tamanho": [320, 180],
+  "nota": "Estante com tres prateleiras. A arte de referencia e pintura suave e precisa ser refeita em pixel art.",
+  "camadas": [
+    { "arquivo": "fundo.png", "alt": "estante, luminaria e luminarias de mesa" },
+    { "arquivo": "luz.png", "luz": true, "anim": "tremular", "alt": "halo da luminaria" },
+    { "arquivo": "plantas.png", "anim": "balancar", "alt": "plantas pendentes" },
+    { "arquivo": "casinha.png", "anim": "pulsar", "alt": "janelas da casa em miniatura" },
+    { "arquivo": "pato.png", "anim": "idle", "alt": "patinho de borracha" }
+  ],
+  "cliques": [
+    { "id": "luz", "acao": "alternar-luz", "rotulo": "acender ou apagar a luz", "area": null },
+    { "id": "pato", "acao": "pato", "rotulo": "apertar o patinho", "area": null },
+    { "id": "casa", "acao": "casa", "rotulo": "acender a casa em miniatura", "area": null }
+  ]
+}

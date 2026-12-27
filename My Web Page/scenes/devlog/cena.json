@@ -1,0 +1,17 @@
+{
+  "id": "devlog",
+  "titulo": "Dev Log",
+  "tamanho": [320, 180],
+  "nota": "Mesa com luminaria, caderno aberto, controle e caneca.",
+  "camadas": [
+    { "arquivo": "fundo.png", "alt": "mesa, caderno e parede listrada" },
+    { "arquivo": "luz.png", "luz": true, "anim": "tremular", "alt": "halo da luminaria" },
+    { "arquivo": "vapor.png", "anim": "subir", "alt": "vapor da caneca" },
+    { "arquivo": "pato.png", "anim": "idle", "alt": "patinho de borracha" }
+  ],
+  "cliques": [
+    { "id": "luz", "acao": "alternar-luz", "rotulo": "acender ou apagar a luz", "area": null },
+    { "id": "pato", "acao": "pato", "rotulo": "apertar o patinho", "area": null },
+    { "id": "caneca", "acao": "vapor", "rotulo": "soltar vapor da caneca", "area": null }
+  ]
+}

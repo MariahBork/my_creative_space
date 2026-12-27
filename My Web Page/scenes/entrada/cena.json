@@ -1,0 +1,12 @@
+{
+  "id": "entrada",
+  "titulo": "Entrada",
+  "tamanho": [360, 240],
+  "nota": "Tela de abertura. A balsa com o pato e o panda flutua; a vela acende durante a carga.",
+  "camadas": [
+    { "arquivo": "fundo.png", "alt": "ceu, agua e margem" },
+    { "arquivo": "balsa.png", "anim": "balancar", "alt": "balsa com o pato e o panda" },
+    { "arquivo": "luz.png", "anim": "pulsar", "alt": "clarao da vela" }
+  ],
+  "cliques": []
+}

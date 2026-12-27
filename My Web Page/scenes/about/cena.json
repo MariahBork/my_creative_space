@@ -1,0 +1,18 @@
+{
+  "id": "about",
+  "titulo": "About",
+  "tamanho": [320, 180],
+  "nota": "Prateleira com monitor CRT, figuras de acao, urso, bau e abajur.",
+  "camadas": [
+    { "arquivo": "fundo.png", "alt": "parede de madeira, prateleira e objetos" },
+    { "arquivo": "luz.png", "luz": true, "anim": "tremular", "alt": "halo do abajur" },
+    { "arquivo": "tela.png", "anim": "pulsar", "alt": "brilho do monitor CRT" },
+    { "arquivo": "planta.png", "anim": "balancar", "alt": "vinhas da planta" },
+    { "arquivo": "pato.png", "anim": "idle", "alt": "patinho de borracha" }
+  ],
+  "cliques": [
+    { "id": "luz", "acao": "alternar-luz", "rotulo": "acender ou apagar a luz", "area": null },
+    { "id": "pato", "acao": "pato", "rotulo": "apertar o patinho", "area": null },
+    { "id": "monitor", "acao": "monitor", "rotulo": "ligar ou desligar o monitor", "area": null }
+  ]
+}
