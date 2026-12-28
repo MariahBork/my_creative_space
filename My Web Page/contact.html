@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | My Creative Space</title>
+  <meta name="description" content="Fale com Mariah Bork.">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="theme-night" data-lang="pt">
+
+  <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">🌗</button>
+  <button id="lang-switch" class="language-switch" aria-label="Trocar idioma">🌍</button>
+
+  <header>
+    <h1 data-i18n="nav.contact">Contato</h1>
+  </header>
+
+  <nav aria-label="Navegação principal">
+    <ul>
+      <li><a href="index.html" data-i18n="nav.entrada">Entrada</a></li>
+      <li><a href="home.html" data-i18n="nav.home">Início</a></li>
+      <li><a href="projects.html" data-i18n="nav.projects">Projetos</a></li>
+      <li><a href="bookshelf.html" data-i18n="nav.bookshelf">Estante</a></li>
+      <li><a href="gallery.html" data-i18n="nav.gallery">Galeria</a></li>
+      <li><a href="pub.html" data-i18n="nav.pub">Pub</a></li>
+      <li><a href="cozy.html" data-i18n="nav.cozy">Cantinho</a></li>
+      <li><a href="devlog.html" data-i18n="nav.devlog">Diário</a></li>
+      <li><a href="about.html" data-i18n="nav.about">Sobre</a></li>
+      <li><a href="contact.html" aria-current="page" data-i18n="nav.contact">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="cena" data-cena="contact" aria-label="Cena do panda na janela"></section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Se quiser conversar sobre um projeto ou só dizer oi, é só mandar.</p>
+      <p><a href="https://github.com/MariahBork" target="_blank" rel="noopener">GitHub</a></p>
+    </section>
+
+    <section id="contato-form">
+      <form id="form-contact" action="#" method="post">
+        <label for="name">Nome</label>
+        <input id="name" type="text" name="name" required>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" required>
+
+        <label for="message">Mensagem</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+      <p id="contact-feedback" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Mariah Bork. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

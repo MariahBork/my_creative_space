@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cantinho | My Creative Space</title>
+  <meta name="description" content="O cantinho aconchegante de Mariah Bork, com player lo-fi.">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="theme-night" data-lang="pt">
+
+  <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">🌗</button>
+  <button id="lang-switch" class="language-switch" aria-label="Trocar idioma">🌍</button>
+
+  <header>
+    <h1 data-i18n="nav.cozy">Cantinho</h1>
+  </header>
+
+  <nav aria-label="Navegação principal">
+    <ul>
+      <li><a href="index.html" data-i18n="nav.entrada">Entrada</a></li>
+      <li><a href="home.html" data-i18n="nav.home">Início</a></li>
+      <li><a href="projects.html" data-i18n="nav.projects">Projetos</a></li>
+      <li><a href="bookshelf.html" data-i18n="nav.bookshelf">Estante</a></li>
+      <li><a href="gallery.html" data-i18n="nav.gallery">Galeria</a></li>
+      <li><a href="pub.html" data-i18n="nav.pub">Pub</a></li>
+      <li><a href="cozy.html" aria-current="page" data-i18n="nav.cozy">Cantinho</a></li>
+      <li><a href="devlog.html" data-i18n="nav.devlog">Diário</a></li>
+      <li><a href="about.html" data-i18n="nav.about">Sobre</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="cena" data-cena="cozy" aria-label="Cena do cantinho com poltrona e vitrola"></section>
+
+    <section id="musica">
+      <h2>Lo-fi</h2>
+      <audio id="lofi-player" controls loop>
+        <source src="assets/music/lofi.mp3" type="audio/mpeg">
+        Seu navegador não suporta o elemento de áudio.
+      </audio>
+      <div class="volume-control">
+        <label for="volume">Volume</label>
+        <input id="volume" type="range" min="0" max="1" step="0.1" value="0.5">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Mariah Bork. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/scene.js"></script>
+</body>
+</html>

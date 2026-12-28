@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos | My Creative Space</title>
+  <meta name="description" content="Projetos de Mariah Bork.">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="theme-night" data-lang="pt">
+
+  <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">🌗</button>
+  <button id="lang-switch" class="language-switch" aria-label="Trocar idioma">🌍</button>
+
+  <header>
+    <h1 data-i18n="nav.projects">Projetos</h1>
+  </header>
+
+  <nav aria-label="Navegação principal">
+    <ul>
+      <li><a href="index.html" data-i18n="nav.entrada">Entrada</a></li>
+      <li><a href="home.html" data-i18n="nav.home">Início</a></li>
+      <li><a href="projects.html" aria-current="page" data-i18n="nav.projects">Projetos</a></li>
+      <li><a href="bookshelf.html" data-i18n="nav.bookshelf">Estante</a></li>
+      <li><a href="gallery.html" data-i18n="nav.gallery">Galeria</a></li>
+      <li><a href="pub.html" data-i18n="nav.pub">Pub</a></li>
+      <li><a href="cozy.html" data-i18n="nav.cozy">Cantinho</a></li>
+      <li><a href="devlog.html" data-i18n="nav.devlog">Diário</a></li>
+      <li><a href="about.html" data-i18n="nav.about">Sobre</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="cena" data-cena="projects" aria-label="Cena da mesa de trabalho"></section>
+
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div class="project-cards">
+
+        <article class="project-card">
+          <img src="assets/images/project-cards/sample1.svg" alt="Prévia do projeto de exemplo 1">
+          <h3>Projeto de exemplo 1</h3>
+          <p>Cartão de exemplo. Troque pela imagem, pelo nome e por uma linha de descrição do projeto de verdade.</p>
+          <a href="#">Ver detalhes</a>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/images/project-cards/sample2.svg" alt="Prévia do projeto de exemplo 2">
+          <h3>Projeto de exemplo 2</h3>
+          <p>Cartão de exemplo. Troque pela imagem, pelo nome e por uma linha de descrição do projeto de verdade.</p>
+          <a href="#">Ver detalhes</a>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/images/project-cards/sample3.svg" alt="Prévia do projeto de exemplo 3">
+          <h3>Projeto de exemplo 3</h3>
+          <p>Cartão de exemplo. Troque pela imagem, pelo nome e por uma linha de descrição do projeto de verdade.</p>
+          <a href="#">Ver detalhes</a>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <button type="button" id="modal-close" class="close" aria-label="Fechar">×</button>
+      <img id="modal-image" src="" alt="Prévia do projeto">
+      <h3 id="modal-title"></h3>
+      <p id="modal-description"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Mariah Bork. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>
