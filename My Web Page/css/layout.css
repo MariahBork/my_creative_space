@@ -1,14 +1,15 @@
-/* Header */
+/* layout.css - esqueleto da pagina: cabecalho, navegacao, conteudo e rodape. */
+
 header {
   text-align: center;
   padding: 2rem 1rem;
 }
 
-/* Navigation */
 nav ul {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  gap: 1.5rem;
+  gap: 0.6rem 1.5rem;
   list-style: none;
   padding: 1rem;
   background: var(--bg-dark);
@@ -18,14 +19,16 @@ nav a {
   font-weight: bold;
 }
 
-/* Main content */
+nav a[aria-current="page"] {
+  color: var(--primary-color);
+}
+
 main {
   max-width: 1000px;
   margin: 2rem auto;
   padding: 1rem;
 }
 
-/* Footer */
 footer {
   text-align: center;
   padding: 1rem;

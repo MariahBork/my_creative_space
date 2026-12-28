@@ -1,5 +1,5 @@
 /* =============================================================
-   scene.css - motor de cenas em pixel art
+   scene.css - aparencia e animacoes das cenas em pixel art
    Uma cena e uma pilha de PNGs do mesmo tamanho. O CSS move as
    camadas, o JS responde aos cliques. Sem dependencia externa.
    ============================================================= */
@@ -52,16 +52,24 @@
   word-break: break-all;
 }
 
-/* ponto clicavel invisivel, posicionado em pixels da cena */
-.cena-ponto {
+/* ponto clicavel invisivel, posicionado em pixels da cena.
+   O seletor comeca por .cena para vencer os estilos gerais de button. */
+.cena .cena-ponto {
   position: absolute;
   padding: 0;
   margin: 0;
   border: 0;
   background: transparent;
+  box-shadow: none;
   cursor: pointer;
 }
-.cena-ponto:focus-visible {
+
+.cena .cena-ponto:hover {
+  background: transparent;
+  transform: none;
+}
+
+.cena .cena-ponto:focus-visible {
   outline: 2px solid #F4C469;
   outline-offset: 2px;
 }

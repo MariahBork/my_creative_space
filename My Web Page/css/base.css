@@ -1,23 +1,40 @@
-/* Reset */
-* {
+/* base.css - reset, cores e tipografia.
+   Os tokens ficam em :root e podem ser sobrescritos por tema (themes.css). */
+
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Base font and colors */
 html {
   font-size: 16px;
 }
 
-body {
-  font-family: 'Inter', sans-serif;
-  line-height: 1.6;
-  background-color: #121212; /* default night theme */
-  color: #f5f5f5;
+:root {
+  /* cores */
+  --primary-color: #ffb347;    /* laranja quente */
+  --secondary-color: #87ceeb;  /* azul ceu */
+  --accent-color: #ff69b4;     /* rosa retro */
+  --bg-dark: #1a1a1a;
+  --bg-light: #faf3e0;
+  --text-dark: #333;
+  --text-light: #f5f5f5;
+
+  /* tipografia */
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-pixel: 'Press Start 2P', 'Courier New', monospace;
 }
 
-/* Links */
+body {
+  font-family: var(--font-body);
+  line-height: 1.6;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+}
+
 a {
   color: #66ccff;
   text-decoration: none;
@@ -27,34 +44,9 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Variables (can be overridden in themes.css) */
-:root {
-  --primary-color: #66ccff;
-  --secondary-color: #ffcc66;
-  --bg-dark: #121212;
-  --bg-light: #ffffff;
-  --text-dark: #222222;
-  --text-light: #f5f5f5;
-}
-
-/* cozy-retro fonts */
-@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600&display=swap');
-
-body {
-  font-family: 'Inter', sans-serif;
-}
-
-h1, h2, h3 {
-  font-family: 'Press Start 2P', cursive;
+h1,
+h2,
+h3 {
+  font-family: var(--font-pixel);
   letter-spacing: 2px;
-}
-
-:root {
-  --primary-color: #ffb347;   /* warm orange */
-  --secondary-color: #87ceeb; /* soft sky blue */
-  --accent-color: #ff69b4;    /* retro pink */
-  --bg-dark: #1a1a1a;
-  --bg-light: #faf3e0;        /* cream background */
-  --text-dark: #333;
-  --text-light: #f5f5f5;
 }

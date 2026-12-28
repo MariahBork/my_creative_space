@@ -1,6 +1,8 @@
-/* High Contrast Mode */
+/* accessibility.css - preferencias de leitura que o visitante liga na hora.
+   Atalhos: Alt+H alto contraste, Alt+F fonte maior (ver js/main.js). */
+
 body.high-contrast {
-  background-color: #000;
+  background: #000;
   color: #fff;
 }
 
@@ -13,17 +15,12 @@ body.high-contrast button {
   color: #000;
 }
 
-/* Font Size Toggle */
 body.font-large {
   font-size: 18px;
 }
 
-body.font-xlarge {
-  font-size: 20px;
-}
-
-/* Focus styles for keyboard navigation */
-:focus {
+/* foco visivel para navegacao por teclado */
+:focus-visible {
   outline: 3px solid var(--secondary-color);
   outline-offset: 2px;
 }

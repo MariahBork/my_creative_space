@@ -1,0 +1,17 @@
+{
+  "id": "cozy",
+  "titulo": "Cantinho",
+  "tamanho": [320, 180],
+  "nota": "Poltrona com ursinho, vitrola, estante e janela noturna. A vitrola toca o lofi de assets/music.",
+  "camadas": [
+    { "arquivo": "fundo.png", "alt": "sala com poltrona, estante e janela" },
+    { "arquivo": "luz.png", "luz": true, "anim": "tremular", "alt": "halo da luminaria de pe" },
+    { "arquivo": "disco.png", "anim": "girar", "alt": "disco da vitrola" },
+    { "arquivo": "pato.png", "anim": "idle", "alt": "patinho de borracha" }
+  ],
+  "cliques": [
+    { "id": "luz", "acao": "alternar-luz", "rotulo": "acender ou apagar a luz", "area": null },
+    { "id": "pato", "acao": "pato", "rotulo": "apertar o patinho", "area": null },
+    { "id": "vitrola", "acao": "tocar", "rotulo": "tocar o lofi", "area": null }
+  ]
+}

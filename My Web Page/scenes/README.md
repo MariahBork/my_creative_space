@@ -6,12 +6,13 @@ mais um `cena.json` que diz o que se move e o que responde ao clique.
 ## Estrutura
 
     scenes/
-      entrada/     tela de abertura (balsa)
+      entrada/     capa (balsa)
       home/        quarto com voce, arte nova
       projects/    mesa de trabalho
       bookshelf/   estante
       gallery/     galeria com os tres quadros
       pub/         balcao
+      cozy/        poltrona, vitrola e estante
       devlog/      mesa com lampada e caderno
       about/       prateleira com o CRT
       contact/     panda na janela
@@ -44,4 +45,4 @@ mais um `cena.json` que diz o que se move e o que responde ao clique.
 
 1. Crie a pasta em `scenes/` com os PNGs e um `cena.json`.
 2. Na pagina, coloque `<section class="cena" data-cena="nome-da-pasta"></section>`
-   e carregue `css/scene.css` e `js/scene.js`.
+   e carregue `js/main.js` e `js/scene.js`.

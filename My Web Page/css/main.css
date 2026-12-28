@@ -1,0 +1,12 @@
+/* main.css
+   Unico arquivo de estilo que as paginas carregam.
+   Cada modulo cuida de uma coisa; a ordem dos imports e a ordem da cascata. */
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600&display=swap');
+@import url('./base.css');
+@import url('./layout.css');
+@import url('./components.css');
+@import url('./themes.css');
+@import url('./animations.css');
+@import url('./accessibility.css');
+@import url('./scene.css');

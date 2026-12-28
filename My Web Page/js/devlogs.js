@@ -1,26 +1,36 @@
-// devlogs.js
-document.addEventListener("DOMContentLoaded", () => {
-  const logsContainer = document.getElementById("logs-container");
+/* devlogs.js - carrega as entradas do diario a partir de data/logs.json.
+   Carregado so em devlog.html. */
+(function () {
+  'use strict';
 
-  if (logsContainer) {
-    fetch("../data/logs.json")
-      .then(response => response.json())
-      .then(logs => {
-        logsContainer.innerHTML = ""; // clear placeholder
-        logs.forEach(log => {
-          const entry = document.createElement("article");
-          entry.classList.add("log-entry");
-          entry.innerHTML = `
-            <h3>${log.title}</h3>
-            <p>${log.content}</p>
-            <small>${log.date}</small>
-          `;
-          logsContainer.appendChild(entry);
-        });
-      })
-      .catch(err => {
-        logsContainer.innerHTML = "<p>Could not load logs.</p>";
-        console.error(err);
+  var container = document.getElementById('logs-container');
+  if (!container) return;
+
+  fetch('data/logs.json')
+    .then(function (resposta) { return resposta.json(); })
+    .then(function (logs) {
+      container.innerHTML = '';
+
+      logs.forEach(function (log) {
+        var entrada = document.createElement('article');
+        entrada.className = 'log-entry';
+
+        var titulo = document.createElement('h3');
+        titulo.textContent = log.title;
+
+        var texto = document.createElement('p');
+        texto.textContent = log.content;
+
+        var data = document.createElement('small');
+        data.textContent = log.date;
+
+        entrada.appendChild(titulo);
+        entrada.appendChild(texto);
+        entrada.appendChild(data);
+        container.appendChild(entrada);
       });
-  }
-});
+    })
+    .catch(function () {
+      container.innerHTML = '<p>Nao consegui carregar o diario. Rode o site por um servidor local.</p>';
+    });
+})();

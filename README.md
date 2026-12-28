@@ -1,101 +1,100 @@
 # My Creative Space
 
-A personal portfolio with a retro pixel-art aesthetic, built in **plain HTML, CSS and
-JavaScript** — no framework, no build. The idea was to have a corner that looks like me
-instead of one more generic portfolio template.
+Portfólio pessoal de Mariah Bork em pixel art. HTML, CSS e JavaScript puros: sem framework e sem etapa de build.
 
-## What the site has
+## Como rodar
 
-- **Light and dark themes**, with the choice saved in the browser
-- **Two languages** (Portuguese and English), with the texts loaded from a JSON file
-- **Dev log** that reads its entries from `data/logs.json` and builds the list on the page
-- **Lo-fi music player** on the cozy corner page
-- **Modals and interactions** for the project cards
-- **Accessibility**: keyboard navigation and reduced-motion support
-
-## Pages
-
-| File | Content |
-|---|---|
-| `html/index.html` | site entry |
-| `html/home.html` | home page with the introduction and highlights |
-| `html/projects.html` | project list with cards and a detail modal |
-| `html/cozy.html` | the lo-fi corner, with the music player |
-| `html/blog.html` | dev log, loaded from `data/logs.json` |
-| `html/about.html` | about me |
-| `html/contact.html` | contact form |
-| `data/lang.json` | texts in both languages |
-
-## How to run
-
-The site needs a local server: the JavaScript uses `fetch` to read `data/lang.json` and
-`data/logs.json`, and the browser blocks that when the page is opened straight from disk
-(`file://`).
+O site precisa de um servidor local. As cenas são carregadas com `fetch` e o navegador bloqueia isso quando a página é aberta direto do disco.
 
 ```bash
-git clone https://github.com/MariahBork/my_creative_space.git
-cd my_creative_space
 cd "My Web Page"
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000/html/index.html`.
+Depois abra <http://localhost:8000/>.
 
-There are no dependencies to install — everything is native HTML, CSS and JavaScript.
-
-## Structure
+## Estrutura
 
 ```
 My Web Page/
-├── html/                  pages
-├── css/
-│   ├── base.css           reset and colour tokens
-│   ├── layout.css         grid and structure
-│   ├── themes.css         light and dark themes
-│   ├── animations.css     transitions and effects
-│   └── accessibility.css  accessibility preferences
-├── js/
-│   ├── theme.js           theme switching
-│   ├── language.js        language switching
-│   ├── devlogs.js         loads the dev log from JSON
-│   ├── audio.js           music player
-│   ├── interactions.js    modals and cards
-│   ├── loader.js          initial loading
-│   └── accessibility.js   keyboard navigation
-├── data/
-│   ├── lang.json          translations
-│   └── logs.json          dev log entries
-└── assets/
-    └── music/             lo-fi track
+├── index.html          Entrada: capa com a cena da balsa
+├── home.html           Início
+├── projects.html       Projetos
+├── bookshelf.html      Estante (o que eu leio)
+├── gallery.html        Galeria
+├── pub.html            Pub
+├── cozy.html           Cantinho aconchegante + player lo-fi
+├── devlog.html         Diário de desenvolvimento
+├── about.html          Sobre
+├── contact.html        Contato
+├── 404.html            Página não encontrada
+├── css/                estilos
+├── js/                 scripts
+├── data/               conteúdo em JSON
+├── scenes/             uma pasta por cena (ver scenes/README.md)
+└── assets/             imagens e música
 ```
 
-## About the images
+### css/
 
-The project previews and the village illustration are **SVG placeholders** for now
-(`assets/images/placeholder.svg` and the copies under `project-cards/`). They exist so the
-page does not show a broken image icon, but they need to be replaced with the real artwork:
-overwrite the files keeping the same name, or point the `src` in the HTML to the new file.
+| Arquivo | O que faz |
+|---|---|
+| `main.css` | único arquivo que as páginas carregam; importa os outros na ordem |
+| `base.css` | reset, cores e fontes |
+| `layout.css` | cabeçalho, navegação, main, rodapé |
+| `components.css` | botões, cards, modal, volume |
+| `themes.css` | tema noite e tema dia |
+| `animations.css` | hover e fade-in |
+| `accessibility.css` | alto contraste e fonte maior |
+| `scene.css` | aparência e animações das cenas |
 
-## Accessibility
+### js/
 
-- Every control is reachable by keyboard, with a visible focus ring
-- `accessibility.js` respects `prefers-reduced-motion` and turns animations off when the
-  system asks for it
-- The themes keep enough contrast between text and background
+| Arquivo | O que faz | Onde é carregado |
+|---|---|---|
+| `main.js` | tema, idioma, volume e atalhos | todas as páginas |
+| `scene.js` | monta uma cena a partir do `cena.json` | páginas com cena |
+| `projects.js` | modal dos projetos | `projects.html` |
+| `devlogs.js` | lista do diário | `devlog.html` |
+| `contact.js` | formulário de contato | `contact.html` |
 
-## Next steps
+## Convenções
 
-- Replace the SVG placeholders with the real artwork
-- Publish to GitHub Pages so the site is online
-- Move the hard-coded texts out of the pages and into `lang.json`
-- Test the navigation with a screen reader
+- Toda página tem o mesmo esqueleto: `head` com um único `<link>` para `css/main.css`, os dois botões de controle, `header`, `nav`, `main`, `footer` e os scripts no fim do `body`.
+- A página atual é marcada no menu com `aria-current="page"`.
+- Cada página tem no máximo uma cena, declarada como `<section class="cena" data-cena="id"></section>`. O id é o nome da pasta em `scenes/`.
+- Textos traduzíveis levam `data-i18n="chave"` e a chave correspondente em `data/lang.json`.
+- As páginas ficam na raiz do site, junto de `index.html`. CSS, JS, dados, cenas e assets ficam nas suas pastas.
+- Scripts carregam só o que a página usa: `main.js` em todas, `scene.js` nas que têm cena, e o script próprio quando existe.
 
-## Tech
+## Páginas e cenas
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+| Página | Cena | Arte |
+|---|---|---|
+| Entrada | `entrada` | balsa com pato e panda |
+| Início | `home` | quarto, arte nova a fazer |
+| Projetos | `projects` | mesa de trabalho |
+| Estante | `bookshelf` | estante (refazer em pixel art) |
+| Galeria | `gallery` | galeria com três quadros |
+| Pub | `pub` | balcão |
+| Cantinho | `cozy` | poltrona, vitrola, estante |
+| Diário | `devlog` | mesa com luminária e caneca |
+| Sobre | `about` | prateleira com monitor CRT |
+| Contato | `contact` | panda na janela |
+| 404 | `notfound` | a definir |
 
----
+## Ao criar uma página nova
 
-**Author:** Mariah Bork · Computer Science, Univali
+1. Copie o esqueleto de `home.html` e troque `<title>`, `<h1>`, `aria-current` e o `data-cena`.
+2. Crie a pasta em `scenes/<novo-id>/` com o `cena.json` e os PNGs.
+3. Adicione o link no `<nav>` de todas as páginas (o menu está copiado em cada uma).
+4. Se a página tiver comportamento próprio, crie `js/<nome>.js` e carregue só nela.
+5. Se houver texto novo para traduzir, acrescente a chave em `data/lang.json`.
+
+## Pendências
+
+- Renomear a pasta `My Web Page` (tem espaço no nome). Os caminhos internos são relativos, então `git mv "My Web Page" site` local resolve e nada quebra.
+- Exportar as artes em camadas (ver `scenes/README.md`).
+- Preencher as áreas de clique de cada cena em `cena.json`.
+- Definir a cena da página 404.
+- Ligar o formulário de contato a um serviço de envio.
