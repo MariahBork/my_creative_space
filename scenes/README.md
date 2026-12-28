@@ -3,17 +3,20 @@
 Cada pasta e uma cena do My Creative Space, e cada cena e um punhado de PNGs
 mais um `cena.json` que diz o que se move e o que responde ao clique.
 
+**A lista completa de camadas de cada sala, com o que desenhar em cada arquivo,
+esta em [docs/camadas.md](../docs/camadas.md).**
+
 ## Estrutura
 
     scenes/
       entrada/     capa (balsa)
-      home/        quarto com voce, arte nova
+      home/        um quarto com voce na mesa
       projects/    mesa de trabalho
       bookshelf/   estante
       gallery/     galeria com os tres quadros
       pub/         balcao
       cozy/        poltrona, vitrola e estante
-      devlog/      mesa com lampada e caderno
+      devlog/      mesa com lampada e caneca
       about/       prateleira com o CRT
       contact/     panda na janela
       notfound/    404, a definir
@@ -36,8 +39,9 @@ mais um `cena.json` que diz o que se move e o que responde ao clique.
 1. Desenhe no tamanho nativo e nao redimensione depois. 320x180 serve, ou
    640x360, desde que todas as camadas da mesma cena tenham o mesmo tamanho.
 2. Exporte PNG. As camadas que nao sao o fundo precisam de fundo transparente.
-3. Nao salve como JPEG e nao amplie com interpolacao suave: e isso que borra.
-4. Sobe os arquivos para a pasta da cena no GitHub, com o nome exato que esta
+3. Exporte cada camada na tela inteira, com a peca na posicao final, sem recortar.
+4. Nao salve como JPEG e nao amplie com interpolacao suave: e isso que borra.
+5. Sobe os arquivos para a pasta da cena no GitHub, com o nome exato que esta
    no `cena.json`. O bloco cinza que aparece hoje no lugar do PNG some sozinho
    assim que o arquivo chega.
 

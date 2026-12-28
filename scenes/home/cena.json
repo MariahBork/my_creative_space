@@ -1,15 +1,17 @@
 {
   "id": "home",
-  "titulo": "Home",
+  "titulo": "Sala",
   "tamanho": [320, 180],
-  "nota": "Arte nova: voce no quarto, na mesa. Unica cena ainda sem arte de referencia.",
+  "nota": "O quarto com voce na mesa. Arte nova, sem referencia. Vapor da caneca, estrelas da janela e poeira no ar sao feito por codigo.",
   "camadas": [
-    { "arquivo": "fundo.png", "alt": "quarto, mesa e painel" },
+    { "arquivo": "fundo.png", "alt": "quarto, parede listrada, janela, prateleira e mesa" },
     { "arquivo": "luz.png", "luz": true, "anim": "tremular", "alt": "halo da luminaria" },
+    { "arquivo": "voce.png", "anim": "idle", "alt": "voce sentada na mesa" },
     { "arquivo": "pato.png", "anim": "idle", "alt": "patinho de borracha" }
   ],
   "cliques": [
     { "id": "luz", "acao": "alternar-luz", "rotulo": "acender ou apagar a luz", "area": null },
-    { "id": "pato", "acao": "pato", "rotulo": "apertar o patinho", "area": null }
+    { "id": "pato", "acao": "pato", "rotulo": "apertar o pato", "area": null },
+    { "id": "caneca", "acao": "vapor", "rotulo": "soltar vapor da caneca", "area": null }
   ]
 }

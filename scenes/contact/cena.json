@@ -1,19 +1,21 @@
 {
   "id": "contact",
-  "titulo": "Contact",
+  "titulo": "Contato",
   "tamanho": [320, 180],
-  "nota": "Panda-vermelho na janela olhando o por do sol com o moinho. O sol descendo enquanto a pessoa escreve fica no codigo da pagina. O pato e o escondido mais dificil: dois pixels la no campo.",
+  "nota": "Panda-vermelho na janela olhando o por do sol com o moinho. A sala mais rica: o sol desce pelo codigo, as pas do moinho e o disco giram, as bolinhas sacodem. O pato e o escondido mais dificil: dois pixels no campo.",
   "camadas": [
-    { "arquivo": "fundo.png", "alt": "quarto, janela, mesa, almofada e paisagem" },
-    { "arquivo": "moinho.png", "anim": "girar", "origem": null, "alt": "pas do moinho" },
+    { "arquivo": "fundo.png", "alt": "quarto, janela e paisagem sem o sol e sem as pas do moinho" },
+    { "arquivo": "sol.png", "anim": "descer", "alt": "disco do sol" },
+    { "arquivo": "moinho.png", "anim": "girar", "alt": "pas do moinho" },
     { "arquivo": "disco.png", "anim": "girar", "alt": "disco do toca-discos" },
     { "arquivo": "luz.png", "luz": true, "anim": "tremular", "alt": "halo da luminaria" },
     { "arquivo": "panda.png", "anim": "idle", "alt": "panda-vermelho no parapeito" },
+    { "arquivo": "bolinhas.png", "alt": "bolinhas de gude dentro da tigela" },
     { "arquivo": "pato.png", "anim": "idle", "alt": "patinho escondido no horizonte" }
   ],
   "cliques": [
     { "id": "luz", "acao": "alternar-luz", "rotulo": "acender ou apagar a luz", "area": null },
-    { "id": "pato", "acao": "pato", "rotulo": "apertar o patinho", "area": null },
+    { "id": "pato", "acao": "pato", "rotulo": "apertar o pato", "area": null },
     { "id": "tigela", "acao": "tigela", "rotulo": "sacudir a tigela de bolinhas", "area": null },
     { "id": "disco", "acao": "tocar", "rotulo": "tocar o disco", "area": null }
   ]

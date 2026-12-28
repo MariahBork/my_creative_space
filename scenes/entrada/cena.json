@@ -1,12 +1,15 @@
 {
   "id": "entrada",
   "titulo": "Entrada",
-  "tamanho": [360, 240],
-  "nota": "Tela de abertura. A balsa com o pato e o panda flutua; a vela acende durante a carga.",
+  "tamanho": [320, 180],
+  "nota": "Capa. A jangada com o pato de fones e o panda flutua; a vela acende durante a passagem. A placa de entrar e desenhada por codigo.",
   "camadas": [
-    { "arquivo": "fundo.png", "alt": "ceu, agua e margem" },
-    { "arquivo": "balsa.png", "anim": "balancar", "alt": "balsa com o pato e o panda" },
-    { "arquivo": "luz.png", "anim": "pulsar", "alt": "clarao da vela" }
+    { "arquivo": "fundo.png", "alt": "ceu estrelado, lua, nuvens e agua" },
+    { "arquivo": "balsa.png", "anim": "balancar", "alt": "jangada com o pato de fones, o panda e o pe da vela" },
+    { "arquivo": "chama.png", "anim": "tremular", "alt": "chama da vela" },
+    { "arquivo": "luz.png", "anim": "pulsar", "alt": "clarao da vela e reflexo na agua" }
   ],
-  "cliques": []
+  "cliques": [
+    { "id": "pato", "acao": "pato", "rotulo": "apertar o pato", "area": null }
+  ]
 }
