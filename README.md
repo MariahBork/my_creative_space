@@ -2,12 +2,13 @@
 
 Portfólio pessoal de Mariah Bork em pixel art. HTML, CSS e JavaScript puros: sem framework e sem etapa de build.
 
-## Como rodar
+**No ar em:** <https://mariahbork.github.io/my_creative_space/>
 
-O site precisa de um servidor local. As cenas são carregadas com `fetch` e o navegador bloqueia isso quando a página é aberta direto do disco.
+## Como rodar localmente
+
+O site precisa de um servidor local: as cenas são carregadas com `fetch` e o navegador bloqueia isso quando a página é aberta direto do disco.
 
 ```bash
-cd "My Web Page"
 python3 -m http.server 8000
 ```
 
@@ -16,7 +17,7 @@ Depois abra <http://localhost:8000/>.
 ## Estrutura
 
 ```
-My Web Page/
+.
 ├── index.html          Entrada: capa com a cena da balsa
 ├── home.html           Início
 ├── projects.html       Projetos
@@ -28,6 +29,7 @@ My Web Page/
 ├── about.html          Sobre
 ├── contact.html        Contato
 ├── 404.html            Página não encontrada
+├── .nojekyll           diz ao GitHub Pages para servir os arquivos como estão
 ├── css/                estilos
 ├── js/                 scripts
 ├── data/               conteúdo em JSON
@@ -58,13 +60,17 @@ My Web Page/
 | `devlogs.js` | lista do diário | `devlog.html` |
 | `contact.js` | formulário de contato | `contact.html` |
 
+## Publicação
+
+O GitHub Pages serve a branch `main`, na raiz do repositório. Todo push em `main` entra no ar em alguns instantes, sem build. O arquivo `.nojekyll` evita que o GitHub passe os arquivos por Jekyll.
+
 ## Convenções
 
 - Toda página tem o mesmo esqueleto: `head` com um único `<link>` para `css/main.css`, os dois botões de controle, `header`, `nav`, `main`, `footer` e os scripts no fim do `body`.
 - A página atual é marcada no menu com `aria-current="page"`.
 - Cada página tem no máximo uma cena, declarada como `<section class="cena" data-cena="id"></section>`. O id é o nome da pasta em `scenes/`.
 - Textos traduzíveis levam `data-i18n="chave"` e a chave correspondente em `data/lang.json`.
-- As páginas ficam na raiz do site, junto de `index.html`. CSS, JS, dados, cenas e assets ficam nas suas pastas.
+- Todos os caminhos são relativos, então o site funciona tanto na raiz de um domínio quanto em subpasta (`/my_creative_space/`).
 - Scripts carregam só o que a página usa: `main.js` em todas, `scene.js` nas que têm cena, e o script próprio quando existe.
 
 ## Páginas e cenas
@@ -93,7 +99,6 @@ My Web Page/
 
 ## Pendências
 
-- Renomear a pasta `My Web Page` (tem espaço no nome). Os caminhos internos são relativos, então `git mv "My Web Page" site` local resolve e nada quebra.
 - Exportar as artes em camadas (ver `scenes/README.md`).
 - Preencher as áreas de clique de cada cena em `cena.json`.
 - Definir a cena da página 404.
