@@ -4,6 +4,8 @@ Portfólio pessoal de Mariah Bork em pixel art. HTML, CSS e JavaScript puros: se
 
 **No ar em:** <https://mariahbork.github.io/my_creative_space/>
 
+**Direção do projeto:** [docs/visao.md](docs/visao.md) descreve o portfólio como um jogo de tela única, com a pixel art integrada ao site. O restante deste README descreve o estado atual do repositório até essa mudança ser aplicada.
+
 ## Como rodar localmente
 
 O site precisa de um servidor local: as cenas são carregadas com `fetch` e o navegador bloqueia isso quando a página é aberta direto do disco.
@@ -30,6 +32,7 @@ Depois abra <http://localhost:8000/>.
 ├── contact.html        Contato
 ├── 404.html            Página não encontrada
 ├── .nojekyll           diz ao GitHub Pages para servir os arquivos como estão
+├── docs/               documento de visão do projeto
 ├── css/                estilos
 ├── js/                 scripts
 ├── data/               conteúdo em JSON
@@ -99,6 +102,7 @@ O GitHub Pages serve a branch `main`, na raiz do repositório. Todo push em `mai
 
 ## Pendências
 
+- Aplicar a direção descrita em `docs/visao.md`: interface dentro da cena, uma tela só.
 - Exportar as artes em camadas (ver `scenes/README.md`).
 - Preencher as áreas de clique de cada cena em `cena.json`.
 - Definir a cena da página 404.
